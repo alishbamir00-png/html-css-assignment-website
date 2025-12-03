@@ -1,0 +1,33 @@
+/* ----- HERO SECTION BACKGROUND IMAGE ------ */
+.hero {
+    height: 100vh;
+    background-image: url('home.p.jpg'); /* Image yahan add karo */
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    position: relative;
+}
+
+/* Blue overlay like screenshot */
+.overlay {
+    position: absolute;
+    top: 0;
+    left: 0;
+    width: 100%;
+    height: 100%;
+    /* background: rgba(0, 30, 70, 0.4);  */
+}
+
+/* Center Heading */
+.hero-title {
+    position: absolute;
+    top: 40%;
+    left: 50%;
+    transform: translate(-50%, -50%);
+    font-size: 80px;
+    font-weight: 700;
+    line-height: 1;
+    color: rgba(3, 32, 61, 0.7);
+    text-align: center;
+    letter-spacing: 2px;
+}
